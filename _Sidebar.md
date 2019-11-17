@@ -2,8 +2,8 @@
 
 - **Setup**
 
-    - [**Installing**]()
+    - [**Installing**](https://github.com/XorTroll/uLaunch/wiki/Setup#installing)
 
-    - [**Uninstalling**]()
+    - [**Uninstalling**](https://github.com/XorTroll/uLaunch/wiki/Setup#uninstalling)
 
-    - [**Disabling**]()
+    - [**Disabling**](https://github.com/XorTroll/uLaunch/wiki/Setup#disabling)
