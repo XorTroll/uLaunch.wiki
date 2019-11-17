@@ -1,9 +1,29 @@
-## uLaunch
+# uLaunch
 
 - **Setup**
 
-    - [**Installing**](https://github.com/XorTroll/uLaunch/wiki/Setup#installing)
+  - [**Installing**](Setup#installing)
 
-    - [**Uninstalling**](https://github.com/XorTroll/uLaunch/wiki/Setup#uninstalling)
+  - [**Uninstalling**](Setup#uninstalling)
 
-    - [**Disabling**](https://github.com/XorTroll/uLaunch/wiki/Setup#disabling)
+  - [**Disabling**](Setup#disabling)
+
+- **Support**
+
+  > Always remember to check in the [FAQ](FAQ) before asking in different places!
+
+  - [**FAQ**](FAQ)
+
+- **Customization**
+
+  - [**Themeing documentation**](Themeing)
+
+  - [**Custom menu entries**](Entries)
+
+- **Functionality**
+
+  - [**Implemented stuff**](Functionality#Implemented-stuff)
+
+  - [**Unimplemented stuff**](Functionality#Unimplemented-stuff)
+
+  - [**Extended/custom stuff**](Functionality#Extended/custom-stuff)
