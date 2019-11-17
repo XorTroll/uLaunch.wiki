@@ -1,6 +1,6 @@
-# uLaunch
+## uLaunch
 
-- Setup
+- **Setup**
 
     - [**Installing**]()
 
