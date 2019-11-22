@@ -30,13 +30,13 @@ JSON format:
 
 - **icon**: Custom icon for the entry. Format can be JPG or PNG, but size must be 256x256 (it will be resized when rendered by uLaunch)
 
-- **name**: 511 characters
+- **name**: Name text
 
-- **author**: 255 characters
+- **author**: Author text
 
-- **version**: 15 characters
+- **version**: Version text
 
-> Note: Those 3 customizable texts can be used for other purposes, not specially for name, author... :)
+> Note: Those 3 customizable texts can be used for other purposes, not specially for name, author... ;)
 
 ## Examples
 
