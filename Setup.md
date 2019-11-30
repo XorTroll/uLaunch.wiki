@@ -18,7 +18,7 @@
 
 Make sure you don't remove anything else but the stuff mentioned here, in order to avoid any potential trouble!
 
-1. Remove `01000000000000` and `0100000000000` folders from your CFW's `titles` folder.
+1. Remove `0100000000001001`, `010000000000100B` and `01008BB00013C000` folders from your CFW's `titles` folder.
 
 2. Remove **ONLY** the `exefs.nsp` file from `0100000000001000` folder inside `titles` (there might be a `romfs` folder, which could be a normal HOME menu theme/NXTheme)
 
