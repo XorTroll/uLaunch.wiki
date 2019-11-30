@@ -167,12 +167,30 @@ Can be customized via files in `/ui`.
 
 - `ui/SettingNoEditable.png` -> 100x100 PNG for settings which cannot be edited (thus can only be seen).
 
-### Top menu
+### Top menu and quick menu icons
 
-The top menu is the small bar shown at the top of the main menu, whose background and icons are customizable.
+These icons consist on 50x50 icons, except Battery ones, which are 30x30:
 
-All the menu icons ({...}Icon.png) are 50x50 icons, except battery ones (BatteryNormalIcon and BatteryChargeIcon are 30x30)
+- `ui/ConnectionIcon.png`
 
-- `ui/TopMenu.png` -> Background of menu (1220x85 PNG)
+- `ui/NoConnectionIcon.png`
 
-- Icons in top menu (50x50 PNGs): ConnectionIcon, NoConnectionIcon, SettingsIcon, ThemesIcon, WebIcon
+- `ui/HelpIcon.png`
+
+- `ui/AlbumIcon.png`
+
+- `ui/PowerIcon.png`
+
+- `ui/SettingsIcon.png`
+
+- `ui/ThemesIcon.png`
+
+- `ui/UserIcon.png`
+
+Top menu has it's background image:
+
+- `ui/TopMenu.png` -> 1220x85
+
+Quick menu has it's central image:
+
+- `ui/QuickMenuMain.png` -> 300x300
