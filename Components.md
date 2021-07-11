@@ -1,24 +1,22 @@
 # uLaunch components
 
-## QDaemon
+## uDaemon
 
-QDaemon is the **main process** (the actual, literal HOME menu replacement), and serves as a **backend or daemon** for the actual menu the user will interact with.
+uDaemon is the **main process** - the actual, literal HOME menu replacement - and serves as a **backend** for the actual menu the user will interact with (uMenu), handling HOME menu functionality.
 
-QDaemon handles vital HOME menu functionality, like suspending/closing titles, closing applets, detecting power button or HOME button presses...
+uDaemon handles essential HOME menu functionality, like suspending/closing titles, closing applets, detecting power button or HOME button presses...
 
-It also provides the menu everything necessary via their communication system.
+It also provides uMenu everything necessary via their `dmi` communication system.
 
-## QMenu
+## uMenu
 
-QMenu is a **library applet** (using eShop applet as donor FWIW) which is the HOME menu **the user will see and interact with**.
+uMenu is a **library applet** (runnign over the eShop applet) which is the HOME menu **the user will see and interact with**.
 
-QMenu is launched and closed by QDaemon when necessary. In order to handle special HOME menu functionality (closing titles, launching them...) it communicates with QDaemon via their communication system.
+uMenu is launched and terminated by uDaemon when necessary. In order to handle special HOME menu functionality (closing titles, launching them...) it communicates with uDaemon via their `dmi` communication system.
 
-## QHbTarget
+## uHbTarget
 
-These two processes (one is a library applet and the other one a -system- application) handle **homebrew launching** for uLaunch. Their common code is a barely edited port of nx-hbloader.
-
-One is used when launching homebrew as applet, and the other one as application.
+Essentially, uHbTarget is a wrapper, a custom nx-hbloader version, which is compiled into 3 builds, one for each kind of process type, to be able to easily **launch homebrew** in applet or application mode.
 
 ## uViewer
 

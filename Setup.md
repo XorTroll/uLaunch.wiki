@@ -1,31 +1,25 @@
 # Setup
 
-## Installing
+## Installing uLaunch
 
 1. Download the latest release ZIP.
 
-2. Locate your CFW's "main" directory (`atmosphere` for Atmosphere, for instance). As a clue, it should contain a `titles` folder inside!
+> Note: this project is released and meant to be used with Atmosphere, so use it with different CFWs at your own risk.
 
-3. Copy the `titles` folder inside the ZIP and paste its contents on your CFW's `titles` dir.
+2. Copy everything inside the ZIP to the root of your SD card.
 
    - If you have never used uLaunch or any kind of HOME menu replacement (NXThemes don't count) you wouldn't need to overwrite any files.
 
-   - You don0't need to remove your normal HOME menu themes (NXThemes) in order to install uLaunch. Those themes are at a `romfs` dir inside `titles/0100000000001000`, while uLaunch's only file in that folder is `exefs.nsp`.
+   - You don't need to remove your normal HOME menu themes (NXThemes) in order to install uLaunch. Those themes are at a `romfs` dir inside `contents/0100000000001000`, while uLaunch's only file in that folder is `exefs.nsp`.
 
-4. Launch your CFW (emuMMC or sysMMC shouldn't matter) and enjoy your custom, new HOME menu!
+3. Launch your CFW (using emuMMC or sysMMC shouldn't make a difference) and enjoy your custom, new HOME menu!
 
-## Uninstalling
+## Removing uLaunch
 
-Make sure you don't remove anything else but the stuff mentioned here, in order to avoid any potential trouble!
+> Important: make sure you don't remove anything else but the stuff mentioned here, in order to avoid any potential trouble!
 
-1. Remove `0100000000001001`, `010000000000100B` and `01008BB00013C000` folders from your CFW's `titles` folder.
+1. If you'd like to keep your custom themes, menu entries, config, etc. then just remove `contents/0100000000001000/exefs.nsp` inside Atmosphere's directory. If you happen to reinstall uLaunch later following the steps mentioned above, your previous themes, config, etc. you will still preserve your themes, config, etc. prior to the removal.
 
-2. Remove **ONLY** the `exefs.nsp` file from `0100000000001000` folder inside `titles` (there might be a `romfs` folder, which could be a normal HOME menu theme/NXTheme)
+2. If you'd like to remove everything, then also remove the `ulaunch` folder on the root of the SD card.
 
-3. (Optional) if you wish to completely remove uLaunch, you can make a full reset by removing the `ulaunch` folder in SD root. Note that this will remove any folders or special entries/homebrew added to main menu! (only the accesses, not the homebrew itself)
-
-## Disabling
-
-The easiest way to disable uLaunch would be renaming its main file, `exefs.nsp` inside `0100000000001000` folder, inside your CFW's `titles` folder, to something like `disabled.nsp` (anything different will be enough).
-
-To re-enable it again, just rename it back to `exefs.nsp`.
+> Note: if you use any HOME menu modification - like NXThemes - make sure you do not delete the entire `0100000000001000` folder, just the `exefs.nsp` file!

@@ -87,3 +87,7 @@ The idea of a custom way to target homebrew started in eQlipse, where there were
 For the rewrite I basically ported both, with some minor fixes and improvements, but the idea and functionality was the same.
 
 Both of them replace certain console titles (eShop applet and flog system application) so launching those with certain input arguments can be used as an improved hbloader.
+
+### Ban risks and donor titles
+
+Last uLaunch releases no longer make use of the **flog** system application due to the ban risk of using it. Therefore, users are required to select one of their titles to be used as a "donor title", so that homebrew will be launched as applications taking over that title.

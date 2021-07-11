@@ -2,8 +2,8 @@
 
 - **uLaunch gives me a blackscreen. How can I fix it?**
 
-  - uLaunch's blackscreens are usually due to invalid JSON files. The JSONs might have been corrupted (due to ExFAT, other homebrews...) so try deleting them.
+  - Make sure you're using the latest release of uLaunch.
 
-- **How do I open the different menus without having to touch the screen?**
+  - If the last uLaunch release is quite old - that is, new firmware updates or new Atmosphere versions have been released - then you might need to wait for a new release to be dropped, and in the meantime you might be able to use testing builds from our [Discord server](https://discord.gg/3KpFyaH).
 
-  - Press (hold) the L or R-stick, and while you do so, the quick menu will become visible. While holding it, move the stick, and release it when you're over the option you wish to select.
+  - uLaunch's blackscreens mighe also be caused due to invalid JSON files. The JSONs might have been corrupted (due to ExFAT, other homebrews...) so try deleting them.

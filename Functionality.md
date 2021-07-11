@@ -48,25 +48,23 @@ This is the list of implemented original HOME menu's functionality:
 
 - More connection-related settings (airplane mode)
 
-### Not planned to be implemented (not worth it)
+### Not planned to be implemented (at least for now)
 
 - eShop functionality
 
-- Parental control (we already have our password system)
+- Parental control
 
-- Console or title updating (at least for now)
+- Console or title updating
 
 ## Extended/custom stuff
 
 - User login system (login once, use that user for everything)
 
-- Passwords for user login
-
 - Folders
 
 - Extended themeing
 
-- BGM (and custom sound effects)
+- BGM (and custom sound effects), related/linked to themeing
 
 - Simple homebrew menu, homebrew in main menu, homebrew applet/application launching
 
@@ -74,4 +72,4 @@ This is the list of implemented original HOME menu's functionality:
 
 - Web browsing straight from the menu
 
-- Screen capturing from a PC, via USB and QForegroundViewer tool
+- Screen capturing from a PC, via USB and uViewer PC tool
