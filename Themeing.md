@@ -192,7 +192,3 @@ These icons consist on 50x50 icons, except Battery ones, which are 30x30:
 Top menu has it's background image:
 
 - `ui/TopMenu.png` -> 1220x85
-
-Quick menu has it's central image:
-
-- `ui/QuickMenuMain.png` -> 300x300
