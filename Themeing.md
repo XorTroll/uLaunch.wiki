@@ -129,7 +129,7 @@ Can be customized via files in `/ui`.
 
     Element customization: consists on menus and items within them, with customizable `visible`, `x` and `y` properties. If `visible` is false, custom X and Y will be ignored.
 
-    - Main menu (`main_menu`): items are `top_menu_bg`, `logo_icon`, `connection_icon`, `user_icon`, `web_icon`, `time_text`, `battery_text`, `battery_icon`, `settings_icon`, `themes_icon`, `firmware_text`, `menu_toggle_button`, `banner_image`, `banner_name_text`, `banner_author_text`, `banner_version_text`, `items_menu` and `guide_buttons`.
+    - Main menu (`main_menu`): items are `top_menu_bg`, `logo_icon`, `connection_icon`, `user_icon`, `web_icon`, `time_text`, `battery_text`, `battery_icon`, `settings_icon`, `themes_icon`, `firmware_text`, `menu_toggle_button`, `banner_image`, `banner_name_text`, `banner_author_text`, `banner_version_text`, `no_entries_text`, `input_bar` and `cur_path_text`.
 
     - Startup/user selection menu (`startup_menu`): `users_menu_item`, `info_text`.
 
@@ -153,15 +153,15 @@ Can be customized via files in `/ui`.
 
 - `ui/Suspended.png` -> 296x296 PNG for the image shown above the suspended title in the main menu.
 
-- `ui/Multiselect.png` -> 296x296 PNG for selected items in multi-select mode in the main menu.
+- `ui/Selected.png` (previously `ui/Multiselect.png`) -> 296x296 PNG over items selected in the main menu.
 
 - `ui/Background.png` -> 1280x720 PNG for the main menu's background.
 
-- `ui/Hbmenu.png` -> 256x256 PNG for the option (in homebrew menu) to directly launch normal hbmenu NRO.
-
 - `ui/Banner{type}.png` -> Different 1280x135 PNG banners for menu item types (BannerFolder, BannerHomebrew or BannerInstalled)
 
-- `ui/GuideButtons.png` -> 200x24 PNG with L/ZL and R/ZR buttons as a hint for the user to know how to open the quick menu.
+- `ui/DefaultHomebrewIcon.png` -> 256x256 PNG as the default icon for homebrews with no own icon.
+
+- `ui/DefaultApplicationIcon.png` -> 256x256 PNG as the default icon for applications with no valid icon.
 
 ## Settings menu
 

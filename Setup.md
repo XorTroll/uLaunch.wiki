@@ -18,8 +18,8 @@
 
 > Important: make sure you don't remove anything else but the stuff mentioned here, in order to avoid any potential trouble!
 
-1. If you'd like to keep your custom themes, menu entries, config, etc. then just remove `contents/0100000000001000/exefs.nsp` inside Atmosphere's directory. If you happen to reinstall uLaunch later following the steps mentioned above, your previous themes, config, etc. you will still preserve your themes, config, etc. prior to the removal.
+1. If you'd like to keep your custom themes, menu entries, config, etc. then just use the `uManager` tool to disable uLaunch. This doesn't remove any data, allowing you to re-enable it back any moment.
 
-2. If you'd like to remove everything, then also remove the `ulaunch` folder on the root of the SD card.
+2. If you'd like to remove everything permanently, then you will have to remove `atmosphere/contents/0100000000001000` and `ulaunch` folders on the SD card. If you also wish to remove `uManager`, then remove `switch/uManager.nro`.
 
 > Note: if you use any HOME menu modification - like NXThemes - make sure you do not delete the entire `0100000000001000` folder, just the `exefs.nsp` file!

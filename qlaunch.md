@@ -22,7 +22,7 @@ qlaunch is the name of the process officially known as **HOME menu**.
 
   - Note that reports are apparently saved even if there is no connection, so that they will be uploaded to N's servers as soon as connection is established. Thus, blocking connection to N's servers (via 90DNS, for example) is, as long as you did ban-baity stuff, a way to delay one's fate. Plain homebrew, aka not touching games or doing suspicious stuff, should not risk bans, but the actual range those have is still unclear.
 
-- qlaunch doesn't just contain the main menu, it does also contain: **news**, **console settings**, **lock screen**... (did I forgot any?)
+- qlaunch doesn't just contain the main menu, it does also contain: **news**, **console settings**, **lock screen**... (did I forget any?)
 
 - Surprisingly, qlaunch's basic functionality (launching titles, detecting HOME press, systems other applets use to interact with it) hasn't (apparently) changed, at least not since 5.1.0 (oldest firmware I did tests related to qlaunch)
 
@@ -66,7 +66,7 @@ This is the list of some remarkable advantages this system has:
 
 - qlaunch's essential threading: a regular qlaunch reimplementation does need threads, since it needs to host its special event handling (the aforementioned general channel, applet messages...) appart from the UI and user input. In uLaunch's case this responsibilities (back-end and front-end functionalities) are split into both the menu and the daemon. Despite being almost invisible, since the daemon (being the system applet in this case) has its unique functionality only it can use, the communication system between the menu library applet and the daemon consists on the menu asking the daemon to perform a certain privileged task (launching titles, detecting HOME menu...) and the response from the daemon with the result and/or the asked data.
 
-### Homebrew and forwarding
+### Homebrew and forwarding with **flog**
 
 A common practice to be able to easily launch homebrew, from the main menu and as application, is to take advantage of the *title override* feature most CFWs provide, or as a last resource, to install forwarder NSPs to target homebrew located at the SD card.
 
@@ -88,6 +88,6 @@ For the rewrite I basically ported both, with some minor fixes and improvements,
 
 Both of them replace certain console titles (eShop applet and flog system application) so launching those with certain input arguments can be used as an improved hbloader.
 
-### Ban risks and donor titles
+### Current approach to forwarding
 
-Last uLaunch releases no longer make use of the **flog** system application due to the ban risk of using it. Therefore, users are required to select one of their titles to be used as a "donor title", so that homebrew will be launched as applications taking over that title.
+Nevertheless, latest uLaunch releases no longer make use of the **flog** system application due to the ban risk of using it. Therefore, users are required to select one of their titles to be used as a "donor title", so that homebrew will be launched as applications taking over that title.

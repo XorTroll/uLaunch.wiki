@@ -8,11 +8,11 @@ This is the list of implemented original HOME menu's functionality:
 
 - Applet launching and closing
 
-- User menu (using myPage applet)
+- User menu (using `myPage` applet)
 
-- Controller managing (using controller applet)
+- Controller managing (using `controller` applet)
 
-- Settings (some of them aren't implemented yet):
+- Settings (only a handful are so far implemented):
 
   - Console nickname
 
@@ -34,7 +34,9 @@ This is the list of implemented original HOME menu's functionality:
 
   - Power off, sleep, reboot
 
-  - Removing SD card (insta-powering off)
+  - SD card removal
+
+  - Gamecard failing to mount
 
 ## Unimplemented stuff
 
@@ -48,7 +50,7 @@ This is the list of implemented original HOME menu's functionality:
 
 - More connection-related settings (airplane mode)
 
-### Not planned to be implemented (at least for now)
+### Not planned to be implemented yet
 
 - eShop functionality
 
@@ -64,12 +66,10 @@ This is the list of implemented original HOME menu's functionality:
 
 - Extended themeing
 
-- BGM (and custom sound effects), related/linked to themeing
+  - BGM (and custom sound effects)
 
 - Simple homebrew menu, homebrew in main menu, homebrew applet/application launching
 
-- Custom HOME menu entry system, being able to launch homebrew with custom args
+- Custom HOME menu entry system, being able to launch homebrew with custom args, and suppporting (sub)folders
 
 - Web browsing straight from the menu
-
-- Screen capturing from a PC, via USB and uViewer PC tool

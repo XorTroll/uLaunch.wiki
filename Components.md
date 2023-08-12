@@ -1,27 +1,23 @@
 # uLaunch components
 
-## uDaemon
+## uSystem
 
-uDaemon is the **main process** - the actual, literal HOME menu replacement - and serves as a **backend** for the actual menu the user will interact with (uMenu), handling HOME menu functionality.
+uSystem is the **main process** - the actual, literal HOME menu replacement - and serves as a **backend** for the actual menu the user will interact with (uMenu), handling HOME menu functionality.
 
-uDaemon handles essential HOME menu functionality, like suspending/closing titles, closing applets, detecting power button or HOME button presses...
+uSystem handles essential HOME menu functionality, like suspending/closing titles, closing applets, detecting power button or HOME button presses...
 
-It also provides uMenu everything necessary via their `dmi` communication system.
+It also provides uMenu everything necessary via their `smi` communication system.
 
 ## uMenu
 
-uMenu is a **library applet** (runnign over the eShop applet) which is the HOME menu **the user will see and interact with**.
+uMenu is a **library applet** (running temporarily over the eShop applet when launched) which is the HOME menu **the user will see and interact with**.
 
-uMenu is launched and terminated by uDaemon when necessary. In order to handle special HOME menu functionality (closing titles, launching them...) it communicates with uDaemon via their `dmi` communication system.
+uMenu is launched and terminated by uSystem when necessary. In order to handle special HOME menu functionality (closing titles, launching them...) it communicates with uSystem via their `smi` communication system.
 
-## uHbTarget
+## uLoader
 
-Essentially, uHbTarget is a wrapper, a custom nx-hbloader version, which is compiled into 3 builds, one for each kind of process type, to be able to easily **launch homebrew** in applet or application mode.
+uLoader is a wrapper, a custom nx-hbloader implementation, which allows to easily **launch homebrew** in applet or application mode or even to **choose homebrews** as some sort of system file dialog.
 
-## uViewer
+## uManager
 
-uViewer is the PC toolbox for uLaunch. Has two main purposes:
-
-- Receiving and **displaying the console's screen** if uLaunch has that option enabled and it's connected over USB.
-
-- **Creating new custom main menu entries** with the help of custom plugins, providing a RetroArch one for really simple ROM forwarder generation.
+uManager is a homebrew NRO application used for controlling uLaunch. Here only those tasks which cannot be performed outside uLaunch (like enabling or disabling uLaunch itself) are controlled, while other more trivial settings (menu entries and so on) are controlled and managed on uLaunch itself.
