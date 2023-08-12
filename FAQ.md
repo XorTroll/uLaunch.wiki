@@ -8,4 +8,4 @@
 
   - The **log files** uLaunch's components generate inside `ulaunch` folder can be really helpful when sharing your issue in Discord or here in GitHub, but make sure they correspond to the issue!
 
-  - uLaunch's blackscreens mighe also be caused due to invalid JSON files. The JSONs might have been corrupted (due to ExFAT, other homebrews...) so try deleting them.
+  - uLaunch's blackscreens might also be caused due to invalid JSON files. The JSONs might have been corrupted (due to ExFAT, other homebrews...) so try deleting them.
