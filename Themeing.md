@@ -12,6 +12,8 @@ Thus, a theme named `DemoTheme` should have its manifest JSON in `sd:/ulaunch/th
 
 **Important note:** any content (sound or UI) not found in the theme will be loaded from the default config, thus there is no need to provide every file (for instance, when making UI-only or sound-only changes)
 
+All the following images (including the theme icon) are PNG examples, but the following formats are supported (just make sure they have the correct name and the correct path): **png**, **jpg**/**jpeg**, **webp**
+
 ## Manifest
 
 A theme's manifest is stored inside `/theme` directory. It is required for the theme to be recognized as a valid one.
@@ -44,7 +46,7 @@ A theme's manifest is stored inside `/theme` directory. It is required for the t
 
     - **author**: Theme author name(s)
 
-- `theme/Icon.png` -> PNG theme icon (suggested size: 100x100, but it will be resized when shown in the theme menu)
+- `theme/Icon.png` -> theme icon (suggested size: 100x100, but it will be resized when shown in the theme menu)
 
 ## Sound
 
@@ -147,31 +149,31 @@ Can be customized via files in `/ui`.
 
 ## Main menu
 
-- `ui/Folder.png` -> 256x256 PNG for folders in the main menu.
+- `ui/Folder.png` -> 256x256 image for folders in the main menu.
 
-- `ui/Cursor.png` -> 296x296 PNG for the cursor pointing at items in the main menu.
+- `ui/Cursor.png` -> 296x296 image for the cursor pointing at items in the main menu.
 
-- `ui/Suspended.png` -> 296x296 PNG for the image shown above the suspended title in the main menu.
+- `ui/Suspended.png` -> 296x296 image for the image shown above the suspended title in the main menu.
 
-- `ui/Selected.png` (previously `ui/Multiselect.png`) -> 296x296 PNG over items selected in the main menu.
+- `ui/Selected.png` (previously `ui/Multiselect.png`) -> 296x296 image over items selected in the main menu.
 
-- `ui/Background.png` -> 1280x720 PNG for the main menu's background.
+- `ui/Background.png` -> 1280x720 image for the main menu's background.
 
-- `ui/Banner{type}.png` -> Different 1280x135 PNG banners for menu item types (BannerFolder, BannerHomebrew or BannerInstalled)
+- `ui/Banner{type}.png` -> Different 1280x135 image banners for menu item types (BannerFolder, BannerHomebrew or BannerInstalled)
 
-- `ui/DefaultHomebrewIcon.png` -> 256x256 PNG as the default icon for homebrews with no own icon.
+- `ui/DefaultHomebrewIcon.png` -> 256x256 image as the default icon for homebrews with no own icon.
 
-- `ui/DefaultApplicationIcon.png` -> 256x256 PNG as the default icon for applications with no valid icon.
+- `ui/DefaultApplicationIcon.png` -> 256x256 image as the default icon for applications with no valid icon.
 
 ## Settings menu
 
-- `ui/SettingEditable.png` -> 100x100 PNG for settings which can be edited.
+- `ui/SettingEditable.png` -> 100x100 image for settings which can be edited.
 
-- `ui/SettingNoEditable.png` -> 100x100 PNG for settings which cannot be edited (thus can only be seen).
+- `ui/SettingNoEditable.png` -> 100x100 image for settings which cannot be edited (thus can only be seen).
 
 ### Top menu and quick menu icons
 
-These icons consist on 50x50 icons, except Battery ones, which are 30x30:
+These are all 50x50 icons (except battery ones, which are 30x30):
 
 - `ui/ConnectionIcon.png`
 
@@ -189,6 +191,10 @@ These icons consist on 50x50 icons, except Battery ones, which are 30x30:
 
 - `ui/UserIcon.png`
 
+- `ui/BatteryNormalIcon.png` (30x30)
+
+- `ui/BatteryChargingIcon.png` (30x30)
+
 Top menu has it's background image:
 
-- `ui/TopMenu.png` -> 1220x85
+- `ui/TopMenu.png` -> 1220x85 image
