@@ -1,6 +1,6 @@
 # Themeing system
 
-> Current theme format version: 0 (will be first release's one, unreleased yet)
+> Current theme format version: 2
 
 Themes consist on plain directories replacing RomFs content.
 

@@ -1,45 +1,13 @@
-# uLaunch
+# uLaunch: themes and customization
 
-- **Setup**
+> ## Themes consist on ZIP files that must be placed in `sd:/ulaunch/themes`
 
-  - [**Installing**](Setup#installing)
+> ## Themes don't have to be completely manually edited: uLaunch provides **uDesign**, an experimental [web theme viewer/editor](https://xortroll.github.io/ulaunch/), so that the remaining work is to provide images, BGM, sound effects and piece it together in this editor
 
-  - [**Uninstalling**](Setup#uninstalling)
+- **Themeing documentation**
 
-  - [**Disabling**](Setup#disabling)
+  - [**Theme specification**](ThemeSpecs)
 
-- **Support**
+  - [**Manual themeing guide**](ThemeManual)
 
-  > Always remember to check in the [FAQ](FAQ) before asking in different places!
-
-  - [**FAQ**](FAQ)
-
-- **Customization**
-
-  - [**Themeing documentation**](Themeing)
-
-  - [**Custom menu entries**](Entries)
-
-- **Components**
-
-  - [**uSystem**](Components#uSystem)
-
-  - [**uMenu**](Components#uMenu)
-
-  - [**uLoader**](Components#uLoader)
-
-  - [**uManager**](Components#uManager)
-
-- **Functionality**
-
-  - [**Implemented stuff**](Functionality#Implemented-stuff)
-
-  - [**Unimplemented stuff**](Functionality#Unimplemented-stuff)
-
-  - [**Extended/custom stuff**](Functionality#Extended/custom-stuff)
-
-- **qlaunch (technical info)**
-
-  - [**Official HOME menu**](qlaunch#Official)
-
-  - [**uLaunch (custom)**](qlaunch#Custom-implementation-uLaunch)
+- [**Custom menu entries**](MenuEntries)
