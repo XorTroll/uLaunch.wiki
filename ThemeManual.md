@@ -2,7 +2,7 @@
 
 This guide details how to manually modify all the different themeable assets, which are properly described in the [base specification](ThemeSpecs) (the two pages are pretty much complementary).
 
-This is only required for manually making the themes completely by yourself: if you plan to use [uDesigner](https://xortroll.github.io/ulaunch/) this guide is not needed at all.
+This is only required for manually making the themes completely by yourself: if you plan to use [uDesigner](https://xortroll.github.io/uLaunch/) this guide is not needed at all.
 
 ## Basic regards
 

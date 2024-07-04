@@ -1,6 +1,6 @@
 # Theme specification
 
-This specification details all the customizable aspects of a theme, without explaining in detail how they are manually edited. Either use [uDesigner](https://xortroll.github.io/ulaunch/) along with this guide, or follow this guide along with the [manual themeing guide](ThemeManual).
+This specification details all the customizable aspects of a theme, without explaining in detail how they are manually edited. Either use [uDesigner](https://xortroll.github.io/uLaunch/) along with this guide, or follow this guide along with the [manual themeing guide](ThemeManual).
 
 > Note: for making quick edits to an existing theme, you can always extract the theme, edit any desired images (by maintaining the image size or checking below which sizes may be acceptable), do the same with any desired audio file, optionally edit the theme manifest directly in the JSON and recompress it as a ZIP.
 
