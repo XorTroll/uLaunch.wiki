@@ -204,6 +204,8 @@ These are `90x90` (or higher) icons shown in the quick menu:
 
 These are (square but arbitrary sized) icons shown over entries in the main menu under certain circumstances.
 
+These icons must be made under the assumption that they will be drawn centered over a `256x256` icon, where all scaling due to menu grid size is automatically done by uMenu itself.
+
 They are meant to serve as an overlay, even extending beyond the icon's size (as can be seen with the default over icons).
 
 - Cursor over icon: the cursor moved by the joysticks/dpad
