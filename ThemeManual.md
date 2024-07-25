@@ -14,11 +14,11 @@ This is only required for manually making the themes completely by yourself: if 
 
   - If multiple of them are present, uLaunch will load the first one it finds (the order may be arbitrary)
 
-- Background music must be MP3 files, and sound effects must be WAV files.
+- Background music must be MP3 files, and sound effects must be WAV files. All audio is expected to be sampled at 44100 Hz.
 
 - All fields/settings are stored in specific JSON files, individually detailed below. All fields are required unless indicated otherwise.
 
-- The [default theme](https://github.com/XorTroll/uLaunch/tree/unew/projects/uMenu/romfs/default) can be checked as an example of all the details explained in this guide.
+- The [default theme](https://github.com/XorTroll/uLaunch/tree/unew/default-theme) can be checked as an example of most of the details explained in this guide (although it has no sound content).
 
 ## Theme manifest
 

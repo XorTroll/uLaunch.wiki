@@ -14,8 +14,8 @@ This specification details all the customizable aspects of a theme, without expl
 
 - Note that, when saving a theme, *uDesigner* will save all icons as PNGs inside the ZIP (in case this were to be an inconvenience)
 
-- Background music must be MP3 files, and sound effects must be WAV files. Both are all optional for any menus.
-
+- Background music must be MP3 files, and sound effects must be WAV files. Both are all optional for any menus. All audio is expected to be sampled at 44100 Hz.
+- 
 - All background music has the following optional fields to be customized (for each menu and global default values):
 
   - Whether the music should loop (boolean value, true or false)
