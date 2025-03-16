@@ -40,7 +40,7 @@ This specification details all the customizable aspects of a theme, without expl
 
 - Colors are provided as RGB or RGBA hex strings (like `#313131` or `#313131FF`).
 
-- The [default theme](https://github.com/XorTroll/uLaunch/tree/unew/projects/uMenu/romfs/default) can be checked as an example of all the assets (except sound ones) explained in this guide.
+- The [default theme](https://github.com/XorTroll/uLaunch/tree/unew/default-theme) can be checked as an example of all the assets (except sound ones) explained in this guide.
 
 ## Theme manifest
 
