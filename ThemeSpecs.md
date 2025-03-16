@@ -80,6 +80,10 @@ uMenu (the uLaunch UI component being themed) has four menus whose names are pre
 
 ![SettingsMenu](SettingsMenu.jpg)
 
+- The **lockscreen menu**:
+
+![LockscreenMenu](LockscreenMenu.jpg)
+
 (Note that the vast majority of a theme consists of *main menu* assets)
 
 ## Theme assets
@@ -186,7 +190,7 @@ Entry icons (size `256x256` or higher) are the icons for entries in the menu:
 
 - Default homebrew entry icon: same as above, but for homebrews with invalid icons
 
-- The other entry icons cover special entries: *album*, *mii editor*, *controller support*, *settings*, *themes* and *web browser*
+- The other entry icons cover special entries: *album*, *mii editor*, *controller support*, *settings*, *themes*, *web browser* and *amiibo options*
 
 #### Input bar
 
@@ -198,7 +202,7 @@ These are `90x90` (or higher) icons shown in the quick menu:
 
 - Power quick icon: for displaying the power options (sleep, power off, reboot) dialog
 
-- The other quick icons cover special entries as well: *album*, *mii editor*, *controller support*, *settings*, *themes* and *web browser*
+- The other quick icons cover special entries as well: *album*, *mii editor*, *controller support*, *settings*, *themes*, *web browser* and *amiibo options*
 
 #### Over icons
 
@@ -270,6 +274,8 @@ Sound effects to customize:
 
 - Open quick menu: played when the quick menu is opened
 
+- Open amiibo options: played when the amiibo option dialog is opened
+
 - Close quick menu: played when the quick menu is closed
 
 - Resume application: played when the suspended application is resumed (and hence the menu is closing)
@@ -316,9 +322,9 @@ Sound effects to customize:
 
 ### Settings menu
 
-Has a text showing a descriptive message of the menu.
+Has two texts showing a descriptive message of the current menu and sub-menu (the sub-menu is unused currently).
 
-Contains an item menu displaying the available settings.
+Contains an item menu displaying the available settings, and an input bar as well.
 
 #### Setting icons
 
@@ -335,3 +341,9 @@ Sound effects to customize:
 - Setting save: played after an editable setting has been edited and saved
 
 - Back: played after the menu is exited and before going back to main menu
+
+### Lockscreen menu
+
+Has main-menu like top texts/icons: connection, time, date and battery (text and icon).
+
+They use the same icons as in the main menu, but the positions/etc can be customized independently for this menu.

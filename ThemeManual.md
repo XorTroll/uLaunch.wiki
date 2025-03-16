@@ -208,6 +208,8 @@ For each menu (and globally outside), the following (all optional) settings can 
 
 - Themes entry icon: `ui/Main/EntryIcon/Themes.*`
 
+- Amiibo options entry icon: `ui/Main/EntryIcon/Amiibo.*`
+
 #### Input bar
 
 - Background: `input_bar`, located at `ui/Main/InputBarBackground.*`
@@ -228,6 +230,8 @@ For each menu (and globally outside), the following (all optional) settings can 
 
 - Themes quick icon: `ui/Main/QuickIcon/Themes.*`
 
+- Amiibo options quick icon: `ui/Main/QuickIcon/Amiibo.*`
+
 #### Over icons
 
 - Cursor over icon: `ui/Main/OverIcon/Cursor.*`
@@ -239,6 +243,14 @@ For each menu (and globally outside), the following (all optional) settings can 
 - Suspended over icon: `ui/Main/OverIcon/Suspended.*`
 
 - Homebrew takeover application over icon: `ui/Main/OverIcon/HomebrewTakeoverApplication.*`
+
+- Corrupted over icon: `ui/Main/OverIcon/Corrupted.*`
+
+- Gamecard over icon: `ui/Main/OverIcon/Gamecard.*`
+
+- "Needs update" over icon: `ui/Main/OverIcon/NeedsUpdate.*`
+
+- "Not launchable" over icon: `ui/Main/OverIcon/NotLaunchable.*`
 
 #### Sound
 
@@ -290,6 +302,8 @@ For each menu (and globally outside), the following (all optional) settings can 
 
 - Open quick menu: `sound/Main/OpenQuickMenu.wav`
 
+- Open amiibo: `sound/Main/OpenAmiibo.wav`
+
 - Close quick menu: `sound/Main/CloseQuickMenu.wav`
 
 - Resume application: `sound/Main/ResumeApplication.wav`
@@ -332,13 +346,19 @@ For each menu (and globally outside), the following (all optional) settings can 
 
 ### Settings menu
 
-- Info text (descriptive message): `info_text`
+- Menu text (menu name): `menu_text`
+
+- Sub-menu text (sub-menu name): `submenu_text`
 
 - Settings menu: `settings_menu`
 
 - Editable setting icon: `ui/Settings/SettingEditableIcon.*`
 
 - Non-editable setting icon: `ui/Settings/SettingNonEditableIcon.*`
+
+#### Input bar
+
+- Background: `input_bar`, located at `ui/Settings/InputBarBackground.*`
 
 #### Sound
 
