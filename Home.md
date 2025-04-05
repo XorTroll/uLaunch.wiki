@@ -1,6 +1,4 @@
-# uLaunch wiki: themes and customization
-
-### Welcome to uLaunch's *customization* wiki!
+## Welcome to uLaunch's *customization* wiki!
 
 You should find here all the information, tips and steps for anything you're looking for customizing uLaunch.
 
