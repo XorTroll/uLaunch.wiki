@@ -1,12 +1,26 @@
 # Theme specification
 
+> This guide details themeing for uLaunch `v1.2.0` and theme format version `3`!
+
 This specification details all the customizable aspects of a theme, without explaining in detail how they are manually edited. Either use [uDesigner](https://xortroll.github.io/uLaunch/) along with this guide, or follow this guide along with the [manual themeing guide](ThemeManual).
 
-> Note: for making quick edits to an existing theme, you can always extract the theme, edit any desired images (by maintaining the image size or checking below which sizes may be acceptable), do the same with any desired audio file, optionally edit the theme manifest directly in the JSON and recompress it as a ZIP.
+> Note: for making quick edits to an existing theme, you can always extract the theme, edit any desired images (by maintaining the image size or checking below which sizes may be acceptable), do the same with any desired audio file, optionally edit the theme manifest directly in the JSON and recompress it as a ZIP, finally renaming the extension for `*.ultheme` for clarity.
+
+## Changelog from format version `2`
+
+> Check this if you just wish to know how to migrate themes to the new format version :)
+
+- `clamp_width`, `clamp_speed`, `clamp_delay` options for texts
+
+- New main menu SFX: `MenuIncrement.wav` and `MenuDecrement.wav`
+
+- New settings menu SFX: `SettingMenuMove.wav`
+
+- Entry icons and over icons should be upscaled based on icons of size `384x384` instead of the `256x256` suggested previously
 
 ## Basic regards
 
-- Unlike old uLaunch themes, themes are loaded on a `1920x1080` (1080p) resolution UI, which means that any old theme assets would have to be rescaled.
+- Themes are loaded on a `1920x1080` (thus 1080p) resolution UI.
 
 - Games are generally referred to as applications (as it is done internally in the console)
 
@@ -32,7 +46,7 @@ This specification details all the customizable aspects of a theme, without expl
 
   - If making themes manually, only those with fields in any existing themes (like in the default theme) can be edited this way.
 
-- Texts are all *static*, and X/Y/align/font size can be customized.
+- Texts are all *static*, and X/Y/align/font size/clamp parameters can be customized.
 
   - Font sizes are predefined as four kinds: small, medium, medium-large and large.
 
@@ -40,7 +54,7 @@ This specification details all the customizable aspects of a theme, without expl
 
 - Colors are provided as RGB or RGBA hex strings (like `#313131` or `#313131FF`).
 
-- The [default theme](https://github.com/XorTroll/uLaunch/tree/unew/default-theme) can be checked as an example of all the assets (except sound ones) explained in this guide.
+- The [default theme](https://github.com/XorTroll/uLaunch/tree/unew/default-theme) can be checked as an example of all the assets explained in this guide. For example sounds from Wii/DSi/3DS sounds, check the [default theme variant with music](https://github.com/XorTroll/uLaunch/tree/unew/default-theme-music)
 
 ## Theme manifest
 
@@ -52,13 +66,15 @@ The manifest contains fields characterizing the theme's name, description, versi
 
 - Theme author
 
+- Theme format version (`3`)
+
 - Theme version
 
   - No standard is enforced, although it's common practice follow version numbers like `v0.7.6` or `1.3`.
 
 - Theme icon (optional)
 
-  - No size is enforced, but it's recommended to use sizes like `256x256` (square and not to big neither too small).
+  - No size is enforced, but it's recommended to use sizes like `256x256` (square and not too big neither too small).
 
 ## Menus
 
@@ -178,7 +194,7 @@ It also has the following texts:
 
 #### Entry icons
 
-Entry icons (size `256x256` or higher) are the icons for entries in the menu:
+Entry icons (size `384x384` or higher) are the icons for entries in the menu:
 
 - Empty entry icon: shown in empty locations of the menu
 
@@ -192,13 +208,17 @@ Entry icons (size `256x256` or higher) are the icons for entries in the menu:
 
 - The other entry icons cover special entries: *album*, *mii editor*, *controller support*, *settings*, *themes*, *web browser* and *amiibo options*
 
+> Note: game/homebrew icons are always 256x256, but everything will be scaled to 384x384 due to conversion factors from 720p to 1080p, so take 384x384 as the reference icon size (uLaunch will do the scaling when the grid is resized, so don't worry about that)
+
+> Extra note: since the regular HOME Menu is always at 720p, it has no problem with 256x256 sized icons, but uLaunch will have some quality drop in the smallest grid size (largest icon size) of 384x384 at the expense of supporting some nice 1080p. 
+
 #### Input bar
 
 The input bar is simply customized with a (*static*) background, where the input bar text will be centered with respect to the background height.
 
 #### Quick icons
 
-These are `90x90` (or higher) icons shown in the quick menu:
+These are `90x90` (or higher, but uLaunch will shrink them to the quick menu item size) icons shown in the quick menu:
 
 - Power quick icon: for displaying the power options (sleep, power off, reboot) dialog
 
@@ -208,7 +228,7 @@ These are `90x90` (or higher) icons shown in the quick menu:
 
 These are (square but arbitrary sized) icons shown over entries in the main menu under certain circumstances.
 
-These icons must be made under the assumption that they will be drawn centered over a `256x256` icon, where all scaling due to menu grid size is automatically done by uMenu itself.
+These icons must be made under the assumption that they will be drawn centered over a `384x384` icon, where all scaling due to menu grid size is automatically done by uLaunch itself (see notes above).
 
 They are meant to serve as an overlay, even extending beyond the icon's size (as can be seen with the default over icons).
 
@@ -221,6 +241,12 @@ They are meant to serve as an overlay, even extending beyond the icon's size (as
 - Suspended over icon: drawn over the currently suspended entry (suspended application)
 
 - Homebrew takeover application over icon: drawn over the application entry being used as donor/takeover for homebrew launching as application
+
+- Corrupted icon: drawn over the games that the console considers as potentially corrupted (those where a verification needs to be performed)
+
+- Needs update icon: pretty self explanatory, I guess
+
+- Not launchable icon: again pretty much self explanatory
 
 #### Sound
 
@@ -288,6 +314,10 @@ Sound effects to customize:
 
 - Error: played when an error happens (application fails to launch, application crashes after launch or gamecard fails to mount)
 
+- Menu increment: played when the user makes the grid bigger
+
+- Menu decrement: played when the user makes the grid smaller
+
 ### Startup menu
 
 Has a text showing a welcome message.
@@ -322,13 +352,13 @@ Sound effects to customize:
 
 ### Settings menu
 
-Has two texts showing a descriptive message of the current menu and sub-menu (the sub-menu is unused currently).
+Has two texts showing a descriptive message of the current menu and sub-menu.
 
 Contains an item menu displaying the available settings, and an input bar as well.
 
 #### Setting icons
 
-Icons for editable and non-editable settings may be customized (arbitrary size, although the higher the better since they will get scaled on the settings menu anyways).
+Icons for editable and non-editable settings may be customized (arbitrary size, although the higher the better since they will get scaled anyways).
 
 #### Sound
 
@@ -341,6 +371,8 @@ Sound effects to customize:
 - Setting save: played after an editable setting has been edited and saved
 
 - Back: played after the menu is exited and before going back to main menu
+
+- Setting menu move: played when the user moves left or right to a different setting menu
 
 ### Lockscreen menu
 

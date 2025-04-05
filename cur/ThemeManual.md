@@ -1,5 +1,7 @@
 # Manual themeing guide
 
+> This guide details themeing for uLaunch `v1.1.0` and theme format version `2`!
+
 This guide details how to manually modify all the different themeable assets, which are properly described in the [base specification](ThemeSpecs) (the two pages are pretty much complementary).
 
 This is only required for manually making the themes completely by yourself: if you plan to use [uDesigner](https://xortroll.github.io/uLaunch/) this guide is not needed at all.
@@ -24,7 +26,7 @@ This is only required for manually making the themes completely by yourself: if 
 
 The manifest is located at `theme/Manifest.json` and has the following fields:
 
-- `format_version`: Integer containing the format version. The current version is `2`, any theme with a lower value it is considered outdated.
+- `format_version`: Integer containing the format version, currently `2`
 
 - `name`: String containing the theme name
 
@@ -42,19 +44,23 @@ uMenu (the uLaunch UI component being themed) has four menus whose names are pre
 
 - The **main menu**, whose components' settings are always inside `main_menu`:
 
-![MainMenu](MainMenu.jpg)
+![MainMenu](../MainMenu.jpg)
 
 - The **startup menu**, whose components' settings are always inside `startup_menu`:
 
-![StartupMenu](StartupMenu.jpg)
+![StartupMenu](../StartupMenu.jpg)
 
 - The **themes menu**, whose components' settings are always inside `themes_menu`:
 
-![ThemesMenu](ThemesMenu.jpg)
+![ThemesMenu](../ThemesMenu.jpg)
 
 - The **settings menu**, whose components' settings are always inside `settings_menu`:
 
-![SettingsMenu](SettingsMenu.jpg)
+![SettingsMenu](../SettingsMenu.jpg)
+
+- The **lockscreen menu**, whose components' settings are always inside `lockscreen_menu`:
+
+![SettingsMenu](../LockscreenMenu.jpg)
 
 (Note that the vast majority of a theme consists of *main menu* assets)
 
